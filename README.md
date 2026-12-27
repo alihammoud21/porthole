@@ -30,14 +30,7 @@ python3 -m porthole scan ~/path/to/your/game     # works today
 
 
 ```
-porthole/
-├── porthole/          CLI — scan, plan, build, sign, install
-├── runtimes/          registry of engines & cores, per-platform build recipes
-├── recipes/           one TOML per game: detection, layout, assets, notes
-├── layouts/           touch control schemes
-├── shell/             the iOS app (Swift) that hosts a runtime
-└── docs/              architecture, legal posture, install paths, compatibility
-```
+And voila, you can start using it!
 
 
 </div>
